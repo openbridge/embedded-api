@@ -23,7 +23,6 @@ If you want the end-to-end sequence first, start with [Getting Started](api-usag
 ## Before You Begin
 
 - API access must be enabled for your Openbridge account by the Openbridge team.
-- The account owner must have the `api-user` role.
 - Refresh tokens are created in the Openbridge UI under `Account -> API Management`.
 - Refresh tokens are shown only once. Store them securely.
 - Destinations are managed in the Openbridge UI, not through the API.
