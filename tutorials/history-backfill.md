@@ -247,6 +247,15 @@ GET https://service.api.openbridge.io/service/history/production/history/meta/ma
 
 If you hit the limit, wait for existing transactions to complete before submitting new ones.
 
+This maximum reflects Amazon's limits on how often a report can be requested, not an
+Openbridge quota. Requesting a report more often than Amazon refreshes it will not return
+fresher data, and bunching requests together raises the chance Amazon throttles or cancels
+them.
+
+For Selling Partner API feeds, [Amazon Selling Partner API Data Feed Limits, Errors, and Constraints](https://docs.openbridge.com/en/articles/4895388-amazon-selling-partner-api-data-feed-limits-errors-and-constraints)
+covers report refresh intervals, rate limits, and the `NO_DATA` and `CANCELED` responses a
+history request can hit. Review it before scheduling large or recurring backfills.
+
 ---
 
 ## Using the CLI

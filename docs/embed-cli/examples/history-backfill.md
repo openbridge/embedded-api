@@ -100,6 +100,11 @@ stage) — and always as an array.
 > This is **not** the list of products that support history. A product can
 > appear here and still have no historical meta.
 
+The ceiling reflects Amazon's limits on how often a report can be requested, not an
+Openbridge quota. Requesting a report more often than Amazon refreshes it will not
+return fresher data, and bunching requests together raises the chance Amazon throttles
+or cancels them.
+
 ---
 
 ## Step 5 — Trigger the backfill
@@ -281,3 +286,6 @@ attempts.
 - [Monitoring pipelines](monitoring-pipelines.md) — watching the jobs a backfill queued
 - [Creating a subscription](creating-a-subscription.md) — why a fresh subscription has no job yet
 - [Command Reference](../commands.md)
+- [Amazon Selling Partner API Data Feed Limits, Errors, and Constraints](https://docs.openbridge.com/en/articles/4895388-amazon-selling-partner-api-data-feed-limits-errors-and-constraints) —
+  report refresh intervals, rate limits, and the `NO_DATA` and `CANCELED` responses a
+  history request can hit

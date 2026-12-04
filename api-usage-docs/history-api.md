@@ -174,6 +174,15 @@ Returns the maximum number of history requests permitted.
 GET https://service.api.openbridge.io/service/history/production/history/meta/max-request
 ```
 
+This ceiling reflects Amazon's limits on how often a report can be requested, not an
+Openbridge quota. Requesting a report more often than Amazon refreshes it will not
+return fresher data, and submitting requests in tight bunches raises the chance Amazon
+throttles or cancels them.
+
+For Selling Partner API feeds, see [Amazon Selling Partner API Data Feed Limits, Errors, and Constraints](https://docs.openbridge.com/en/articles/4895388-amazon-selling-partner-api-data-feed-limits-errors-and-constraints) for
+report refresh intervals, rate limits, and the `NO_DATA` and `CANCELED` responses a
+history request can hit.
+
 ---
 
 ## Field Reference
